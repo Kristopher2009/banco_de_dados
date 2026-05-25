@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="./Cad.js"defer></script>
+    <link rel="stylesheet" href="./style.css">
+    <title>Sistema Trator</title>
+</head>
+<body>
+    <h1>Sistema de Cadastros</h1>
+    <br>
+    <form>
+        <label for="nome">Nome do Trator</label> <br>
+        <input type="text" id="nome"><br><br>
+    
+        <label for="marca">Marca do Trator</label> <br>
+        <input type="text" id="marca"><br><br>
+    
+        <label for="porte">Porte do Trator:</label> <br>
+        <select id="porte">
+            <option value="pequeno">Pequeno</option>
+            <option value="medio">Médio</option>
+            <option value="grande">Grande</option>
+
+        </select><br><br>
+        <label for="anoFab">Ano de Fabricação</label> <br>
+        <input type="text" id="anoFab"><br><br>
+        
+        <label for="precoCusto">Preço Final</label> <br>
+        <input type="text" id="precoCusto"><br><br>
+        <button id="btnCadastrar">Cadastrar</button>
+    </form>
+    <div id="res"></div>
+</body>
+</html>
